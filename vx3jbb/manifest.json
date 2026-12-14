@@ -738,5 +738,42 @@
     "idea": "Tighten the spacing between measures for a shorter page."
    }
   ]
+ },
+ {
+  "slug": "script2",
+  "name": "Script Opened (Round 2)",
+  "what": "Read the spoken script, leave notes on individual lines, and decide whether to approve it.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Spoken Lines",
+    "axis": "Recommended",
+    "idea": "Read one spoken line at a time and tap it to leave a note."
+   },
+   {
+    "n": 2,
+    "name": "Ruled Lines",
+    "axis": "Line Dividers",
+    "idea": "A thin rule separates each spoken line from the next."
+   },
+   {
+    "n": 3,
+    "name": "Numbered Lines",
+    "axis": "Line Numbers",
+    "idea": "A small number beside each line makes it easy to refer back to it."
+   },
+   {
+    "n": 4,
+    "name": "Larger Type",
+    "axis": "Reading Size",
+    "idea": "Larger type makes the spoken lines easier to read at a glance."
+   },
+   {
+    "n": 5,
+    "name": "After the Script",
+    "axis": "Next Step Placement",
+    "idea": "The reminder about what comes after approval sits below the last line."
+   }
+  ]
  }
 ]
