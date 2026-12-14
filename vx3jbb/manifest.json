@@ -849,5 +849,42 @@
     "idea": "See unscheduled Final videos beside the month on a laptop or below it on a phone."
    }
   ]
+ },
+ {
+  "slug": "dashboard2",
+  "name": "Dashboard (Round 2)",
+  "what": "Check what needs your attention, whether you have enough videos to post, and where each project stands.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Runway First",
+    "axis": "Recommended",
+    "idea": "See how far ahead your posts are, then check your next three tasks and the count at each stage."
+   },
+   {
+    "n": 2,
+    "name": "Pipeline Flow",
+    "axis": "Pipeline Emphasis",
+    "idea": "Follow the arrows from Ideas to Posted before checking your tasks."
+   },
+   {
+    "n": 3,
+    "name": "Today First",
+    "axis": "First Action Emphasis",
+    "idea": "Start with the first task in its own card, then see the rest of your queue."
+   },
+   {
+    "n": 4,
+    "name": "Posting Week",
+    "axis": "Calendar Detail",
+    "idea": "See which Monday, Wednesday, and Friday posting slots have a gap this week."
+   },
+   {
+    "n": 5,
+    "name": "Four Cards",
+    "axis": "Section Layout",
+    "idea": "Scan four cards for your tasks, posting runway, pipeline, and weekly ideas."
+   }
+  ]
  }
 ]
