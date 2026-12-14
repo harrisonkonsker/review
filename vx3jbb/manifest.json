@@ -1,0 +1,742 @@
+[
+ {
+  "slug": "lock",
+  "name": "Lock Screen",
+  "what": "Enter the password to open the content app.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Password and Open",
+    "axis": "Recommended",
+    "idea": "The password field sits directly above Open."
+   },
+   {
+    "n": 2,
+    "name": "Open at Bottom",
+    "axis": "Button Placement",
+    "idea": "Open sits at the bottom of the form, within reach of your thumb."
+   },
+   {
+    "n": 3,
+    "name": "Centered Title",
+    "axis": "Title Alignment",
+    "idea": "The app name sits in the center of its space."
+   },
+   {
+    "n": 4,
+    "name": "Smaller Title",
+    "axis": "Title Size",
+    "idea": "A smaller app name gives the password field more emphasis."
+   },
+   {
+    "n": 5,
+    "name": "Framed Field",
+    "axis": "Form Grouping",
+    "idea": "A thin frame groups the password field and Open button."
+   }
+  ]
+ },
+ {
+  "slug": "welcome",
+  "name": "Welcome",
+  "what": "Save the app to your Home Screen and open the dashboard.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Ready With Tip",
+    "axis": "Recommended",
+    "idea": "See what needs you and how to add the app to your Home Screen."
+   },
+   {
+    "n": 2,
+    "name": "Count Without Ring",
+    "axis": "Count Style",
+    "idea": "The number of items that need you appears without a ring."
+   },
+   {
+    "n": 3,
+    "name": "Tip First",
+    "axis": "Section Order",
+    "idea": "The Home Screen instructions come before the dashboard invitation."
+   },
+   {
+    "n": 4,
+    "name": "Roomier Steps",
+    "axis": "Step Spacing",
+    "idea": "More space separates the two Safari steps."
+   },
+   {
+    "n": 5,
+    "name": "Action at Bottom",
+    "axis": "Button Placement",
+    "idea": "Open Dashboard sits at the foot of the screen."
+   }
+  ]
+ },
+ {
+  "slug": "dashboard",
+  "name": "Dashboard",
+  "what": "See how many videos are in each stage and what needs your attention.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Stages and Tasks",
+    "axis": "Recommended",
+    "idea": "Stage counts come first, with the next three tasks in To Do."
+   },
+   {
+    "n": 2,
+    "name": "To Do First",
+    "axis": "Section Order",
+    "idea": "To Do comes before the stage counts."
+   },
+   {
+    "n": 3,
+    "name": "Two Across",
+    "axis": "Tile Columns",
+    "idea": "Fewer tiles share each row, giving each stage more room."
+   },
+   {
+    "n": 4,
+    "name": "Counts Beside Labels",
+    "axis": "Count Placement",
+    "idea": "Each count sits alongside its stage name."
+   },
+   {
+    "n": 5,
+    "name": "Roomier Tasks",
+    "axis": "Task Spacing",
+    "idea": "Extra space separates the items in To Do."
+   }
+  ]
+ },
+ {
+  "slug": "projects",
+  "name": "Projects",
+  "what": "Find an active video, check its phase, or follow it.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Project Cards",
+    "axis": "Recommended",
+    "idea": "Each project has a follow star and a bar showing its phase."
+   },
+   {
+    "n": 2,
+    "name": "Ruled Rows",
+    "axis": "List Layout",
+    "idea": "Projects share a list with a thin line between rows."
+   },
+   {
+    "n": 3,
+    "name": "Phase Rings",
+    "axis": "Progress Shape",
+    "idea": "A small ring shows how far each video has moved through production."
+   },
+   {
+    "n": 4,
+    "name": "Leading Stars",
+    "axis": "Star Placement",
+    "idea": "The follow star sits before the project title."
+   },
+   {
+    "n": 5,
+    "name": "Compact Cards",
+    "axis": "Card Density",
+    "idea": "Less space between the title and phase makes each card shorter."
+   }
+  ]
+ },
+ {
+  "slug": "more",
+  "name": "More Menu",
+  "what": "Open the six destinations in the More tab.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Icon Menu",
+    "axis": "Recommended",
+    "idea": "More opens a short menu with a symbol beside each destination."
+   },
+   {
+    "n": 2,
+    "name": "Names Only",
+    "axis": "Menu Icons",
+    "idea": "Each destination appears by name alone."
+   },
+   {
+    "n": 3,
+    "name": "Two Columns",
+    "axis": "Menu Columns",
+    "idea": "The six destinations fit into three pairs."
+   },
+   {
+    "n": 4,
+    "name": "Closer Rows",
+    "axis": "Row Spacing",
+    "idea": "A shorter menu keeps the six destinations closer together."
+   },
+   {
+    "n": 5,
+    "name": "Bottom Sheet",
+    "axis": "Menu Placement",
+    "idea": "The destinations open in a sheet at the bottom of the screen."
+   }
+  ]
+ },
+ {
+  "slug": "ideas",
+  "name": "Ideas Board",
+  "what": "Choose which ideas should become scripts this week.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Swipe Deck",
+    "axis": "Recommended",
+    "idea": "Read one idea and its hook before you decide."
+   },
+   {
+    "n": 2,
+    "name": "Compact Deck",
+    "axis": "Card Density",
+    "idea": "A shorter card brings the choices closer to the idea."
+   },
+   {
+    "n": 3,
+    "name": "Left-Aligned Cards",
+    "axis": "Text Alignment",
+    "idea": "The title and summary start at the left edge of the card."
+   },
+   {
+    "n": 4,
+    "name": "Choices First",
+    "axis": "Action Placement",
+    "idea": "The three choices sit above the card."
+   },
+   {
+    "n": 5,
+    "name": "Hook First",
+    "axis": "Reading Order",
+    "idea": "Read the opening hook before the idea summary."
+   }
+  ]
+ },
+ {
+  "slug": "idea",
+  "name": "One Idea",
+  "what": "Read an idea and decide whether to turn it into a script.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Pitch and Hook",
+    "axis": "Recommended",
+    "idea": "Read what you would say, then check the hook and why the idea matters now."
+   },
+   {
+    "n": 2,
+    "name": "Opening Hook First",
+    "axis": "Reading Order",
+    "idea": "Read the two opening lines before the rest of the pitch."
+   },
+   {
+    "n": 3,
+    "name": "Larger Pitch",
+    "axis": "Text Size",
+    "idea": "The words you would say appear in larger type."
+   },
+   {
+    "n": 4,
+    "name": "Decision First",
+    "axis": "Action Placement",
+    "idea": "The choices sit above the pitch on a phone and above the context on a laptop."
+   },
+   {
+    "n": 5,
+    "name": "Quoted Hook",
+    "axis": "Hook Treatment",
+    "idea": "A slim rule sets the two opening lines apart."
+   }
+  ]
+ },
+ {
+  "slug": "scripts",
+  "name": "Scripts",
+  "what": "Choose a draft that needs your review.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Drafts With Preview",
+    "axis": "Recommended",
+    "idea": "Select a draft to read its opening line before you open the script."
+   },
+   {
+    "n": 2,
+    "name": "Compact Rows",
+    "axis": "Row Density",
+    "idea": "Tighter rows bring the drafts closer together."
+   },
+   {
+    "n": 3,
+    "name": "Separate Draft Cards",
+    "axis": "List Format",
+    "idea": "Each draft sits on its own card."
+   },
+   {
+    "n": 4,
+    "name": "Draft Number First",
+    "axis": "Metadata Placement",
+    "idea": "The draft number comes before the script title."
+   },
+   {
+    "n": 5,
+    "name": "Open Button First",
+    "axis": "Action Placement",
+    "idea": "The button to open the script comes before the preview."
+   }
+  ]
+ },
+ {
+  "slug": "script",
+  "name": "Script Opened",
+  "what": "Read a script, leave notes on individual lines, and decide what happens next.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Line by Line",
+    "axis": "Recommended",
+    "idea": "Each spoken line has its own space with the screen direction underneath."
+   },
+   {
+    "n": 2,
+    "name": "Compact Lines",
+    "axis": "Line Density",
+    "idea": "Less space between lines shows more of the script at once."
+   },
+   {
+    "n": 3,
+    "name": "Numbered Lines",
+    "axis": "Line Numbers",
+    "idea": "A number beside each line makes it easier to find again."
+   },
+   {
+    "n": 4,
+    "name": "Inset Screen Cues",
+    "axis": "Cue Treatment",
+    "idea": "A grey strip sets each screen direction apart from the spoken line."
+   },
+   {
+    "n": 5,
+    "name": "Larger Spoken Lines",
+    "axis": "Text Size",
+    "idea": "The spoken words appear in larger type while the screen directions stay small."
+   }
+  ]
+ },
+ {
+  "slug": "storyboard",
+  "name": "Storyboard",
+  "what": "Review the planned shots by place and approve the storyboard.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Shot Grid",
+    "axis": "Recommended",
+    "idea": "Scan each frame and its caption in script order."
+   },
+   {
+    "n": 2,
+    "name": "Wide Frames",
+    "axis": "Frame Shape",
+    "idea": "Wider frames leave more room below for captions."
+   },
+   {
+    "n": 3,
+    "name": "Large Frames",
+    "axis": "Grid Density",
+    "idea": "Fewer frames per row make each drawing easier to inspect."
+   },
+   {
+    "n": 4,
+    "name": "Captions First",
+    "axis": "Caption Placement",
+    "idea": "Read the caption above each frame."
+   },
+   {
+    "n": 5,
+    "name": "Framed Shot Cards",
+    "axis": "Card Boundary",
+    "idea": "A border keeps each drawing and its caption together."
+   }
+  ]
+ },
+ {
+  "slug": "shot",
+  "name": "One Shot",
+  "what": "Check one storyboard picture against the script and decide what to change.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Picture First",
+    "axis": "Recommended",
+    "idea": "See the picture, read the line, then decide whether the shot looks right."
+   },
+   {
+    "n": 2,
+    "name": "Line First",
+    "axis": "Reading Order",
+    "idea": "Read the spoken line before looking at the picture."
+   },
+   {
+    "n": 3,
+    "name": "Taller Frame",
+    "axis": "Picture Size",
+    "idea": "The picture has more room above and below the flashcards."
+   },
+   {
+    "n": 4,
+    "name": "Decide in Place",
+    "axis": "Action Placement",
+    "idea": "The three choices sit just after the camera note."
+   },
+   {
+    "n": 5,
+    "name": "Caption Under Picture",
+    "axis": "Camera Note Placement",
+    "idea": "The camera note sits directly under the picture it describes."
+   }
+  ]
+ },
+ {
+  "slug": "project",
+  "name": "One Project",
+  "what": "See where a video stands and open the work it needs next.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Next Action First",
+    "axis": "Recommended",
+    "idea": "Read the draft from the top of the page or open a project file below."
+   },
+   {
+    "n": 2,
+    "name": "Files First",
+    "axis": "Section Order",
+    "idea": "The project files come before the draft that needs a read."
+   },
+   {
+    "n": 3,
+    "name": "Wide File Tiles",
+    "axis": "Tile Layout",
+    "idea": "Each file gets its own row with its details on the right."
+   },
+   {
+    "n": 4,
+    "name": "Current Phase Only",
+    "axis": "Phase Labels",
+    "idea": "The phase line names only the stage the video is in."
+   },
+   {
+    "n": 5,
+    "name": "Quieter File Tiles",
+    "axis": "Tile Detail",
+    "idea": "Available files show just their names and icons."
+   }
+  ]
+ },
+ {
+  "slug": "filmed",
+  "name": "Filmed",
+  "what": "See which filmed videos are waiting for a first cut.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Filmed Queue",
+    "axis": "Recommended",
+    "idea": "Each video shows its picture and the note about its footage."
+   },
+   {
+    "n": 2,
+    "name": "Compact Footage Rows",
+    "axis": "Row Density",
+    "idea": "Smaller pictures and closer rows fit the footage notes into less space."
+   },
+   {
+    "n": 3,
+    "name": "Separate Footage Cards",
+    "axis": "Row Borders",
+    "idea": "A light border separates each video and its footage note."
+   },
+   {
+    "n": 4,
+    "name": "Camera Icons",
+    "axis": "Thumbnail Style",
+    "idea": "A camera icon stands in for each video picture."
+   },
+   {
+    "n": 5,
+    "name": "Full Width Notes",
+    "axis": "Note Placement",
+    "idea": "The footage note runs beneath the title and picture."
+   }
+  ]
+ },
+ {
+  "slug": "editing",
+  "name": "Editing",
+  "what": "Find an unseen cut and open it to watch.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Cut Queue",
+    "axis": "Recommended",
+    "idea": "Each cut shows its picture, version, and a dot if you haven\u2019t watched it."
+   },
+   {
+    "n": 2,
+    "name": "Compact Cut Rows",
+    "axis": "Row Density",
+    "idea": "Smaller pictures bring the cut titles closer together."
+   },
+   {
+    "n": 3,
+    "name": "Separate Cut Cards",
+    "axis": "Row Borders",
+    "idea": "Each cut has its own bordered card."
+   },
+   {
+    "n": 4,
+    "name": "Cut Icons",
+    "axis": "Thumbnail Style",
+    "idea": "Each cut uses the same clapperboard icon in place of a picture."
+   },
+   {
+    "n": 5,
+    "name": "Dot by Title",
+    "axis": "Unseen Dot Placement",
+    "idea": "The unseen dot sits next to the video title."
+   }
+  ]
+ },
+ {
+  "slug": "cut",
+  "name": "Cut Opened",
+  "what": "Watch one cut, check what changed, and decide what happens next.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Watch First",
+    "axis": "Recommended",
+    "idea": "Watch the cut and read what changed before making a decision."
+   },
+   {
+    "n": 2,
+    "name": "Changes First",
+    "axis": "Reading Order",
+    "idea": "Read what changed before watching the cut."
+   },
+   {
+    "n": 3,
+    "name": "Larger Player",
+    "axis": "Player Size",
+    "idea": "A taller player gives the video more room."
+   },
+   {
+    "n": 4,
+    "name": "Time Above Track",
+    "axis": "Control Order",
+    "idea": "The playback time and frame controls sit above the scrubber."
+   },
+   {
+    "n": 5,
+    "name": "Plain Video Poster",
+    "axis": "Poster Style",
+    "idea": "A plain grey preview puts the play button in focus."
+   }
+  ]
+ },
+ {
+  "slug": "review",
+  "name": "Review Page",
+  "what": "Watch a cut and mark the moments that need edits.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Cut and Notes",
+    "axis": "Recommended",
+    "idea": "Watch the cut with its notes below on a phone or beside it on a laptop."
+   },
+   {
+    "n": 2,
+    "name": "Larger Player",
+    "axis": "Player Size",
+    "idea": "Give the video more room while keeping the notes within reach."
+   },
+   {
+    "n": 3,
+    "name": "Note Beside Time",
+    "axis": "Add Note Placement",
+    "idea": "Put the add-note control next to the current time."
+   },
+   {
+    "n": 4,
+    "name": "Stacked Notes",
+    "axis": "Timestamp Placement",
+    "idea": "Put each timestamp above its note so the words have the full row."
+   },
+   {
+    "n": 5,
+    "name": "Notes First",
+    "axis": "Reading Order",
+    "idea": "Put the notes before the player for a second pass through the cut."
+   }
+  ]
+ },
+ {
+  "slug": "final",
+  "name": "Final",
+  "what": "Find approved videos with their captions and posting platforms.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Posting Queue",
+    "axis": "Recommended",
+    "idea": "See what is ready to post and which cuts are still in editing."
+   },
+   {
+    "n": 2,
+    "name": "Cut Tiles",
+    "axis": "Editing List Format",
+    "idea": "Show each cut in editing as a thumbnail tile."
+   },
+   {
+    "n": 3,
+    "name": "Folded Editing List",
+    "axis": "Editing List Visibility",
+    "idea": "Open the Editing heading when you want to see the waiting cuts."
+   },
+   {
+    "n": 4,
+    "name": "Titles Only",
+    "axis": "Thumbnail Visibility",
+    "idea": "Identify the cuts in editing by title and version alone."
+   },
+   {
+    "n": 5,
+    "name": "Compact Cut Rows",
+    "axis": "Row Density",
+    "idea": "Bring the cuts in editing closer together."
+   }
+  ]
+ },
+ {
+  "slug": "library",
+  "name": "Library",
+  "what": "Check views on posted videos or restore a scrapped project.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Two Shelves",
+    "axis": "Recommended",
+    "idea": "See posted videos and scrapped projects together."
+   },
+   {
+    "n": 2,
+    "name": "Library Tabs",
+    "axis": "Section Navigation",
+    "idea": "Switch between Posted and Scrapped at the top."
+   },
+   {
+    "n": 3,
+    "name": "Compact Shelves",
+    "axis": "Row Density",
+    "idea": "Use shorter rows to scan posted and scrapped projects."
+   },
+   {
+    "n": 4,
+    "name": "Plain Text Rows",
+    "axis": "Empty State Treatment",
+    "idea": "Show each project as a plain text row without an icon."
+   },
+   {
+    "n": 5,
+    "name": "Folded Scrapped List",
+    "axis": "Archive Visibility",
+    "idea": "Keep the scrapped projects under a heading that opens on demand."
+   }
+  ]
+ },
+ {
+  "slug": "comments",
+  "name": "Comments",
+  "what": "Find a note you left and check whether it is open, sent, or done.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Status Tabs",
+    "axis": "Recommended",
+    "idea": "Open one status at a time to read its notes."
+   },
+   {
+    "n": 2,
+    "name": "Status Sections",
+    "axis": "Status Navigation",
+    "idea": "Show open, sent, and done notes in separate sections on the same page."
+   },
+   {
+    "n": 3,
+    "name": "Left Aligned Inbox",
+    "axis": "Empty State Alignment",
+    "idea": "Line up the script title and each quote with the left edge of the tabs."
+   },
+   {
+    "n": 4,
+    "name": "Comment in Place",
+    "axis": "Comment Action Placement",
+    "idea": "Start a comment directly below the list."
+   },
+   {
+    "n": 5,
+    "name": "Full Width Tabs",
+    "axis": "Tab Width",
+    "idea": "Give each status the same amount of space in the tab row."
+   }
+  ]
+ },
+ {
+  "slug": "metrics",
+  "name": "Metrics",
+  "what": "Check each platform\u2019s audience, views, and recorded trends.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Platform Summary",
+    "axis": "Recommended",
+    "idea": "See each platform\u2019s counts and trends together."
+   },
+   {
+    "n": 2,
+    "name": "Metric Tiles",
+    "axis": "Metric Layout",
+    "idea": "Give each measure a tile of its own within its platform."
+   },
+   {
+    "n": 3,
+    "name": "Inline Trends",
+    "axis": "Chart Placement",
+    "idea": "Put each trend beside its number."
+   },
+   {
+    "n": 4,
+    "name": "TikTok First",
+    "axis": "Platform Order",
+    "idea": "Show the TikTok measures before the YouTube measures."
+   },
+   {
+    "n": 5,
+    "name": "Compact Measures",
+    "axis": "Row Density",
+    "idea": "Tighten the spacing between measures for a shorter page."
+   }
+  ]
+ }
+]

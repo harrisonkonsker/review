@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Content app restyle picks</title>
+<meta name="claude:search" content="A one-by-one picker for restyling a web app. Each page of the app shows five mockups side by side, as a phone or a laptop screen; you pick one, add an optional note, and approve it before moving to the next page. Looks like a white design review board with red accents and a progress row of steps.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a design review
+   IDEA a review board: one app page at a time, five phones pinned side by side
+   PICTURE the five phone mockups themselves, large
+   COLOUR white ground, ink #2e2d29, Cardinal #8c1515 for the one action, green #175e54 for approved
+   TYPE Archivo 800 titles + Arial text
+   LAYOUT laptop: title row, five phones in one row, note and button below; phone: swipe the phones, sticky approve bar */
+:root{color-scheme:light;--bg:#fff;--ink:#2e2d29;--muted:#53565a;--line:#e6e2dd;--frame:#d9d4ce;--red:#8c1515;--green:#175e54;--paper:#fbf8f3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
+.wrap{max-width:1320px;margin:0 auto;padding-block:20px 120px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:Archivo,"Arial Narrow",Arial,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:0}
+h2{font-size:clamp(30px,4vw,44px);margin-top:6px}
+.what{color:var(--muted);margin:6px 0 0;max-width:60ch}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 22px}
+.steps button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--muted);font:600 12px Arial,sans-serif;cursor:pointer;padding:0}
+.steps button.ok{background:var(--green);border-color:var(--green);color:#fff}
+.steps button.redo{border-color:var(--red);color:var(--red)}
+.steps button.cur{outline:2px solid var(--ink);outline-offset:2px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.count{font:600 14px Arial,sans-serif;color:var(--muted);white-space:nowrap}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px}
+.opt{border:1px solid var(--line);border-radius:14px;padding:10px;background:#fff;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:10px;position:relative}
+.opt:hover{border-color:#bdb6ad}
+.opt.on{border:2px solid var(--ink);padding:9px}
+.opt .ph{border:1px solid var(--frame);border-radius:10px;overflow:hidden;background:var(--paper);aspect-ratio:390/844}
+.opt img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.opt .nm{font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.opt .ax{font-size:13px;color:var(--muted)}
+.opt .id{font-size:14px;line-height:1.4}
+.rec{font-size:12px;font-weight:700;color:var(--red);white-space:nowrap}
+.tick{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:none;place-items:center;flex:none}
+.opt.on .tick{display:grid}
+.zoom{font-size:13px;color:var(--muted);text-decoration:underline;text-decoration-color:#bbb;background:none;border:0;padding:0;cursor:pointer;align-self:flex-start;min-height:28px}
+.decide{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;max-width:900px}
+textarea{width:100%;min-height:52px;border:1px solid var(--line);border-radius:12px;padding:13px;font:16px/1.4 Arial,sans-serif;resize:vertical;color:var(--ink)}
+.btns{display:flex;flex-direction:column;align-items:center;gap:6px}
+.go{height:52px;border-radius:14px;border:0;background:var(--red);color:#fff;font:700 16px Arial,sans-serif;padding:0 28px;cursor:pointer;white-space:nowrap}
+.go:disabled{opacity:.35;cursor:default}
+.quiet{background:none;border:0;color:var(--muted);text-decoration:underline;text-decoration-color:#bbb;font:14px Arial,sans-serif;cursor:pointer;min-height:32px}
+.state{font-size:14px;color:var(--muted);margin-top:10px;min-height:20px}
+.state.ok{color:var(--green)}
+.done{border:1px solid var(--line);border-radius:14px;padding:28px;margin-top:22px;max-width:640px}
+.done ul{padding-left:18px;margin:12px 0 0}
+.lb{position:fixed;inset:0;background:rgba(46,45,41,.55);display:grid;place-items:center;padding:16px;z-index:9}
+.lb img{max-height:92vh;max-width:min(92vw,430px);border-radius:12px;background:#fff}
+.empty{color:var(--muted);margin-top:40px}
+.view{display:inline-flex;gap:18px;margin-top:14px}.view button{background:none;border:0;border-bottom:2px solid transparent;padding:6px 0;font:600 15px Arial,sans-serif;color:var(--muted);cursor:pointer;min-height:36px}.view button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.row.wide{grid-template-columns:repeat(2,minmax(0,1fr))}.row.wide .ph{aspect-ratio:1280/800}
+.lb.w img{max-width:94vw;max-height:94vh}
+@media(max-width:900px){.row.wide{display:grid;grid-template-columns:minmax(0,1fr);overflow:visible}.row.wide .opt{flex:none}.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}.opt{flex:0 0 min(70vw,300px);scroll-snap-align:start}.decide{grid-template-columns:minmax(0,1fr)}
+.btns{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));flex-direction:row;justify-content:space-between;z-index:5}.go{flex:1;max-width:340px}}
+</style>
+</head><body><div class="wrap">
+  <h1 id="kicker">Content App Restyle</h1>
+  <div class="head"><h2 id="pname">Loading Pages</h2><span class="count" id="count"></span></div>
+  <p class="what" id="what"></p>
+  <div class="view" role="tablist" aria-label="Screen Size"><button role="tab" id="v-phone" aria-selected="true">Phone</button><button role="tab" id="v-wide" aria-selected="false">Laptop</button></div>
+  <div class="steps" id="steps" aria-label="Pages"></div>
+  <div id="main"></div>
+</div>
+<script src="../config.js"></script>
+<script>
+{
+const S={pages:[],i:0,picks:{},db:null,wide:false};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sel=null;
+const suf=()=>S.wide?'-wide':'';
+function setView(w){S.wide=w;$('v-phone').setAttribute('aria-selected',!w);$('v-wide').setAttribute('aria-selected',w);try{localStorage.setItem('rs-view',w?'wide':'phone')}catch(e){}draw()}
+function firstOpen(){const k=S.pages.findIndex(p=>!(S.picks[p.slug]&&S.picks[p.slug].status));return k<0?S.pages.length:k}
+function steps(){$('steps').innerHTML=S.pages.map((p,k)=>{const r=S.picks[p.slug]||{};return `<button data-k="${k}" class="${r.status==='approved'?'ok':r.status==='redo'?'redo':''}${k===S.i?' cur':''}" title="${esc(p.name)}" aria-label="${esc(p.name)}">${k+1}</button>`}).join('');
+$('steps').querySelectorAll('button').forEach(b=>b.onclick=()=>go(+b.dataset.k))}
+function go(k){S.i=k;sel=null;draw();window.scrollTo({top:0})}
+function draw(){steps();const n=S.pages.length;
+if(S.i>=n){const ok=S.pages.filter(p=>(S.picks[p.slug]||{}).status==='approved').length;const redo=S.pages.filter(p=>(S.picks[p.slug]||{}).status==='redo');
+$('pname').textContent='All Pages Reviewed';$('count').textContent=ok+' of '+n+' Approved';$('what').textContent='Claude reads these picks and builds the approved versions into the app.';
+$('main').innerHTML=`<div class="done"><b>${ok} approved${redo.length?', '+redo.length+' sent back for another round':''}.</b>${redo.length?'<ul>'+redo.map(p=>`<li>${esc(p.name)}</li>`).join('')+'</ul>':''}<p class="what">Tap any number above to change a pick.</p></div>`;return}
+const p=S.pages[S.i];const r=S.picks[p.slug]||{};if(sel==null&&r.pick)sel=r.pick;
+$('pname').textContent=p.name;$('count').textContent='Page '+(S.i+1)+' of '+n;$('what').textContent=p.what||'';
+$('main').innerHTML=`<div class="row${S.wide?' wide':''}" id="row">${p.options.map(o=>`<button class="opt${sel===o.n?' on':''}" data-n="${o.n}" aria-pressed="${sel===o.n}"><div class="ph"><img src="options/${esc(p.slug)}-${o.n}${suf()}.jpg" alt="${esc(p.name)}, option ${o.n}: ${esc(o.name)}" loading="${S.i<2?'eager':'lazy'}"></div><div class="nm"><span>${o.n}. ${esc(o.name)}</span>${o.n===1?'<span class="rec">Recommended</span>':''}<span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>${o.n===1?'':`<div class="ax">${esc(o.axis)}</div>`}<div class="id">${esc(o.idea)}</div><span class="zoom" data-z="${o.n}" role="button" tabindex="0">See Full Size</span></button>`).join('')}</div>
+<div class="decide"><div><label for="note" class="ax" style="display:block;margin-bottom:6px;color:var(--muted);font-size:14px">Anything to change on the one you picked? (optional)</label><textarea id="note" placeholder="e.g. option 2 but with the red button from option 1">${esc(r.comment||'')}</textarea><div class="state${r.status==='approved'?' ok':''}" id="state" aria-live="polite">${r.status==='approved'?'Approved option '+r.pick:r.status==='redo'?'Sent back for another round':''}</div></div>
+<div class="btns"><button class="go" id="ok" ${sel?'':'disabled'}>${sel?'Approve Option '+sel:'Pick One to Approve'}</button><button class="quiet" id="redo">None of These</button></div></div>`;
+$('row').querySelectorAll('.opt').forEach(b=>b.onclick=e=>{const z=e.target.closest('[data-z]');if(z){lightbox(p,+z.dataset.z);return}sel=+b.dataset.n;$('row').querySelectorAll('.opt').forEach(x=>{const on=+x.dataset.n===sel;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});$('ok').disabled=false;$('ok').textContent='Approve Option '+sel});
+$('ok').onclick=()=>save(p,'approved');$('redo').onclick=()=>{if(!$('note').value.trim()){$('note').focus();$('state').textContent='Say what is wrong with all five, then tap None of These again';return}save(p,'redo')}}
+function lightbox(p,n){const d=document.createElement('div');d.className='lb'+(S.wide?' w':'');d.innerHTML=`<img src="options/${esc(p.slug)}-${n}${suf()}.jpg" alt="${esc(p.name)} option ${n}, full size">`;d.onclick=()=>d.remove();document.body.append(d)}
+const VID='restyle-picks-2026-12';
+function tok(){try{let k=localStorage.getItem('rs-token');if(!k){k=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('rs-token',k)}return k}catch(e){return 'x'}}
+function cache(){try{localStorage.setItem('rs-picks',JSON.stringify(S.picks))}catch(e){}}
+async function save(p,status){const rec={slug:p.slug,page:p.name,pick:status==='approved'?sel:null,status,comment:$('note').value.trim(),updated:new Date().toISOString()};
+$('ok').disabled=true;$('state').className='state';$('state').textContent='Saving';
+const SCRIPT=window.REVIEW_SCRIPT;
+try{if(!SCRIPT)throw new Error('no backend');await fetch(SCRIPT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'add',video:VID,version:p.slug,t:0,e:null,text:JSON.stringify(rec),tag:'pick',name:'Heshy',token:tok()})});
+S.picks[p.slug]=rec;cache();$('state').className='state ok';$('state').textContent='Saved';setTimeout(()=>go(firstOpen()>S.i?firstOpen():S.i+1),450)}
+catch(e){$('ok').disabled=false;$('state').textContent='Not saved, check your connection and try again'}}
+async function boot(){$('v-phone').setAttribute('aria-selected',!S.wide);$('v-wide').setAttribute('aria-selected',S.wide);try{const r=await fetch('manifest.json');S.pages=await r.json()}catch(e){$('pname').textContent='Pages Did Not Load';return}
+try{S.picks=JSON.parse(localStorage.getItem('rs-picks')||'{}')||{}}catch(e){}
+S.i=firstOpen();draw();
+try{const SCRIPT=window.REVIEW_SCRIPT;if(!SCRIPT)return;const j=await (await fetch(SCRIPT+'?video='+encodeURIComponent(VID))).json();
+(j.notes||[]).sort((a,b)=>String(a.created).localeCompare(String(b.created))).forEach(n=>{try{const v=JSON.parse(n.text);if(v&&v.slug)S.picks[v.slug]=v}catch(e){}});cache();S.i=firstOpen();sel=null;draw()}catch(e){}}
+boot();
+}
+</script>
+</body></html>
