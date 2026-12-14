@@ -5,56 +5,81 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Review</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap">
 <link rel="stylesheet" href="../review.css">
 <script>window.REVIEW = { video: 'w4js6p', title: 'Talk: One Lecture, Endless Ways' };</script>
 <script src="../config.js"></script>
 </head><body>
-<div class="wrap">
+<main class="wrap">
   <header>
-    <h1 id="title">Talk: One Lecture, Endless Ways<small id="vidname">Loading…</small></h1>
-    <label class="hint" for="ver">Version <select id="ver"></select></label>
+    <div>
+      <h1 id="title">Talk: One Lecture, Endless Ways</h1>
+      <p class="context">Review<span id="vidname"></span></p>
+    </div>
+    <label class="version">
+      <span id="versionLabel" aria-hidden="true">Version</span>
+      <select id="ver" aria-label="Choose Version" title="Choose Version"></select>
+    </label>
   </header>
   <div class="grid">
-    <section class="stage" aria-label="Player">
-      <div class="player"><video id="vid" controls playsinline preload="metadata"></video></div>
-      <div class="tc">
-        <div class="time" id="time">0:00.00 <span>/ 0:00</span></div>
-        <div class="btns">
-          <button class="btn" id="back2">−2s</button><button class="btn" id="prevf">−1f</button><button class="btn" id="nextf">+1f</button><button class="btn" id="fwd2">+2s</button>
+    <section class="stage" aria-label="Cut Player">
+      <div class="player"><video id="vid" controls playsinline preload="metadata" aria-label="Cut Video"></video></div>
+      <div class="timeline" id="timeline">
+        <div id="bar" role="slider" aria-label="Video Timeline" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" tabindex="0">
+          <div id="fill"></div><div id="rng" hidden></div><div id="head"></div>
+        </div>
+        <div id="markers"></div>
+      </div>
+      <div class="tools">
+        <div class="time"><span id="time">0:00.00</span> <small id="duration">/ 0:00</small></div>
+        <div class="frames" role="group" aria-label="Playback Steps">
+          <button id="back2" aria-label="Back Two Seconds" title="Back Two Seconds">−2s</button>
+          <button id="prevf" aria-label="Previous Frame" title="Previous Frame (,)">−1f</button>
+          <button id="nextf" aria-label="Next Frame" title="Next Frame (.)">+1f</button>
+          <button id="fwd2" aria-label="Forward Two Seconds" title="Forward Two Seconds">+2s</button>
         </div>
       </div>
-      <div class="bar" id="bar" role="slider" aria-label="Timeline with notes" tabindex="0"><div class="fill" id="fill"></div><div class="rng" id="rng" hidden></div><div class="head" id="head"></div></div>
-      <div class="row" id="addWide">
-        <button class="btn" id="range" aria-pressed="false">Mark a stretch</button>
-        <button class="btn primary" id="add">Add note here (N)</button>
-      </div>
-      <form class="namebox" id="namebox" hidden>
-        <label class="hint" for="nm">Your name, so Harrison knows who said what. You only do this once.</label>
-        <input type="text" id="nm" autocomplete="name" placeholder="First name">
-        <div class="row" style="justify-content:flex-end"><button type="button" class="btn" id="ncancel">Cancel</button><button type="submit" class="btn primary">Continue</button></div>
-      </form>
-      <form class="composer" id="composer" hidden>
-        <div class="at" id="at">At 0:00.00</div>
-        <label class="hint" for="txt">What should change?</label>
-        <textarea id="txt" placeholder="e.g. Cut this pause. Caption covers his mouth. Card pops in too late."></textarea>
-        <div class="tags" id="tags" role="group" aria-label="Type of note"></div>
-        <div class="row" style="justify-content:flex-end"><button type="button" class="btn" id="cancel">Cancel</button><button type="submit" class="btn primary" id="save">Save note</button></div>
-        <div class="hint kbd">⌘/Ctrl + Enter saves.</div>
-      </form>
-      <div class="status" id="status" role="status"></div>
+      <button class="quiet" id="range" aria-pressed="false">Mark a Stretch</button>
     </section>
-    <section class="notes" aria-label="Notes">
-      <div class="listhead">
-        <div class="top"><h2 id="count">Notes</h2>
-          <div class="tags" role="group" aria-label="Show"><button class="chip on" data-f="open">Open</button><button class="chip" data-f="all">All</button><button class="chip" data-f="done">Done</button></div>
-        </div>
-        <div class="people" id="people" hidden></div>
+    <section class="notes" aria-labelledby="notesHeading">
+      <div class="section-head">
+        <h2 id="notesHeading">Notes</h2>
+        <button class="quiet" id="add" title="Add Note (N)">+ Add Note at 0:00</button>
       </div>
-      <div class="list" id="list"></div>
+      <details id="filters">
+        <summary>Filters<span id="count"></span></summary>
+        <div class="tags" role="group" aria-label="Note Status">
+          <button class="chip on" data-f="open" aria-pressed="true">Open</button>
+          <button class="chip" data-f="all" aria-pressed="false">All</button>
+          <button class="chip" data-f="done" aria-pressed="false">Done</button>
+        </div>
+        <div class="tags" id="people" role="group" aria-label="Reviewer" hidden></div>
+      </details>
+      <div id="list"></div>
+      <button class="quiet" id="more" hidden aria-controls="list">See More</button>
+      <p class="status" id="status" role="status"></p>
     </section>
   </div>
-</div>
-<div class="dock" id="dock"><button class="btn" id="rangeM" aria-pressed="false">Stretch</button><button class="btn primary" id="addM">Add note at 0:00.00</button></div>
+</main>
+<dialog id="sheet" aria-labelledby="at">
+  <form id="namebox" hidden>
+    <h2 id="nameTitle">Your Name</h2>
+    <label for="nm">Name</label>
+    <input type="text" id="nm" autocomplete="name" placeholder="First Name" required maxlength="60">
+    <button type="submit" class="primary">Continue</button>
+    <button type="button" class="quiet cancel" id="ncancel">Cancel</button>
+  </form>
+  <form id="composer" hidden>
+    <h2 id="at">Add Note</h2>
+    <p class="context" id="author"></p>
+    <label for="txt">Your Note</label>
+    <textarea id="txt" placeholder="What Should Change?" required></textarea>
+    <div class="tags" id="tags" role="group" aria-label="Note Type"></div>
+    <button type="submit" class="primary" id="save">Save Note</button>
+    <button type="button" class="quiet cancel" id="cancel">Cancel</button>
+    <div class="hint kbd">⌘/Ctrl + Enter saves.</div>
+    <p class="status" id="formStatus" role="status"></p>
+  </form>
+</dialog>
 <script src="../review.js"></script>
 </body></html>
