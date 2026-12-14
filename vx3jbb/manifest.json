@@ -775,5 +775,79 @@
     "idea": "The reminder about what comes after approval sits below the last line."
    }
   ]
+ },
+ {
+  "slug": "scripts2",
+  "name": "Scripts (Round 2)",
+  "what": "Read each draft, leave notes, or approve the spoken script.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Script List",
+    "axis": "Recommended",
+    "idea": "Choose a script by its title and status icon, then open it to read or leave notes."
+   },
+   {
+    "n": 2,
+    "name": "Reader First",
+    "axis": "Starting View",
+    "idea": "Open directly to the first draft and use All 7 to return to the list."
+   },
+   {
+    "n": 3,
+    "name": "Opening Lines",
+    "axis": "Row Preview",
+    "idea": "Read the first two spoken lines in each row before opening the draft."
+   },
+   {
+    "n": 4,
+    "name": "Visible Status Key",
+    "axis": "Status Key Placement",
+    "idea": "See what each icon means above the list."
+   },
+   {
+    "n": 5,
+    "name": "Grouped by Status",
+    "axis": "List Grouping",
+    "idea": "Find drafts under Needs You, With Claude, Approved, or Screen Plan Written."
+   }
+  ]
+ },
+ {
+  "slug": "calendar",
+  "name": "Calendar",
+  "what": "See which posting days have a video and how long the ready videos will last.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Month Grid",
+    "axis": "Recommended",
+    "idea": "See the whole month and drag a video to an open posting day."
+   },
+   {
+    "n": 2,
+    "name": "Four Posting Weeks",
+    "axis": "Calendar Layout",
+    "idea": "See the next four weeks with just Monday, Wednesday, and Friday in each row."
+   },
+   {
+    "n": 3,
+    "name": "Posting Agenda",
+    "axis": "Calendar Layout",
+    "idea": "Read the upcoming posting dates in order with a gap beside each open day."
+   },
+   {
+    "n": 4,
+    "name": "Runway First",
+    "axis": "Runway Display",
+    "idea": "Compare the ready weeks of content with a four-week goal above the month."
+   },
+   {
+    "n": 5,
+    "name": "Unscheduled Final Videos",
+    "axis": "Unscheduled List",
+    "idea": "See unscheduled Final videos beside the month on a laptop or below it on a phone."
+   }
+  ]
  }
 ]
