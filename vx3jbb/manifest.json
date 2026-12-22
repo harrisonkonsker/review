@@ -489,7 +489,7 @@
     "n": 1,
     "name": "Cut Queue",
     "axis": "Recommended",
-    "idea": "Each cut shows its picture, version, and a dot if you haven\u2019t watched it."
+    "idea": "Each cut shows its picture, version, and a dot if you haven’t watched it."
    },
    {
     "n": 2,
@@ -705,13 +705,13 @@
  {
   "slug": "metrics",
   "name": "Metrics",
-  "what": "Check each platform\u2019s audience, views, and recorded trends.",
+  "what": "Check each platform’s audience, views, and recorded trends.",
   "options": [
    {
     "n": 1,
     "name": "Platform Summary",
     "axis": "Recommended",
-    "idea": "See each platform\u2019s counts and trends together."
+    "idea": "See each platform’s counts and trends together."
    },
    {
     "n": 2,
@@ -884,6 +884,43 @@
     "name": "Four Cards",
     "axis": "Section Layout",
     "idea": "Scan four cards for your tasks, posting runway, pipeline, and weekly ideas."
+   }
+  ]
+ },
+ {
+  "slug": "built",
+  "name": "Things I Built Card",
+  "what": "Read how a build was made and what you told the AI, without one dense paragraph.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Numbered List",
+    "axis": "Recommended",
+    "idea": "Each build step sits on its own numbered line under a plain heading."
+   },
+   {
+    "n": 2,
+    "name": "Step Rail",
+    "axis": "Sequence Emphasis",
+    "idea": "Numbered dots joined by a line show the order, and your words appear as dated quotes."
+   },
+   {
+    "n": 3,
+    "name": "Folded Rows",
+    "axis": "Least on Screen",
+    "idea": "Two closed rows show the step and note counts, and open only when you tap them."
+   },
+   {
+    "n": 4,
+    "name": "Step Cards",
+    "axis": "Separation",
+    "idea": "Each step gets its own soft grey box with a small step label."
+   },
+   {
+    "n": 5,
+    "name": "Your Words First",
+    "axis": "Order",
+    "idea": "Your dated quotes come first, then the numbered steps that followed from them."
    }
   ]
  }
