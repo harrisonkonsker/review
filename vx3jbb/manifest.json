@@ -927,7 +927,7 @@
  {
   "slug": "sparks",
   "name": "Ideas as Short Sparks",
-  "what": "Each idea becomes one short, catchy line in plain words anyone can follow, with an analogy instead of jargon. The full card is written only after a yes. Sample lines; the Women's Health row is a placeholder.",
+  "what": "Each idea becomes one short, catchy line in plain words anyone can follow, with an analogy instead of jargon. Three separate topics: AI on its own, Health on its own, and AI + Health together, plus Study Tools. The full card is written only after a yes. Sample lines; rows marked Sample are placeholders.",
   "options": [
    {
     "n": 1,
@@ -945,7 +945,7 @@
     "n": 3,
     "name": "Grouped by Topic",
     "axis": "By subject",
-    "idea": "Lines grouped under AI in Medicine, Study Tools and Women's Health."
+    "idea": "Lines grouped under AI, Health, AI + Health and Study Tools."
    },
    {
     "n": 4,
