@@ -923,5 +923,42 @@
     "idea": "Your dated quotes come first, then the numbered steps that followed from them."
    }
   ]
+ },
+ {
+  "slug": "sparks",
+  "name": "Ideas as Short Sparks",
+  "what": "Each idea becomes one short, catchy line in plain words anyone can follow, with an analogy instead of jargon. The full card is written only after a yes. Sample lines; the Women's Health row is a placeholder.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Headline List",
+    "axis": "Scan many",
+    "idea": "One catchy line per idea, with topic filters on top. Tap a line to open the full card."
+   },
+   {
+    "n": 2,
+    "name": "One at a Time (Recommended)",
+    "axis": "Decide fast",
+    "idea": "One big line fills the screen with a plain analogy under it. Swipe right to keep, left to pass."
+   },
+   {
+    "n": 3,
+    "name": "Grouped by Topic",
+    "axis": "By subject",
+    "idea": "Lines grouped under AI in Medicine, Study Tools and Women's Health."
+   },
+   {
+    "n": 4,
+    "name": "News, Then Questions",
+    "axis": "What is new",
+    "idea": "What is happening in AI first, then questions worth asking."
+   },
+   {
+    "n": 5,
+    "name": "Line Plus Analogy",
+    "axis": "Line and why",
+    "idea": "The catchy line, one plain analogy under it, and a quiet keep button."
+   }
+  ]
  }
 ]
