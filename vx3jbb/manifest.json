@@ -960,5 +960,42 @@
     "idea": "The catchy line, one plain analogy under it, and a quiet keep button."
    }
   ]
+ },
+ {
+  "slug": "cardfit",
+  "name": "Idea Card Without the Empty Space",
+  "what": "The swipe card on the Ideas board shows one hook, but the card is tall and the hook sits at the bottom, so most of the card is blank. Five ways to fix that. All show the same hook and the same four answer buttons.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Card Fits the Hook",
+    "axis": "Smaller card",
+    "idea": "The card shrinks to the size of the hook, so there is no empty space. The next two hooks show underneath."
+   },
+   {
+    "n": 2,
+    "name": "Bigger Hook, Fills the Card (Recommended)",
+    "axis": "Bigger text",
+    "idea": "The hook is larger and fills the card. The idea count line and the This Week row come off to give it room. Small count and score at the bottom."
+   },
+   {
+    "n": 3,
+    "name": "Hook Plus Why",
+    "axis": "Add the reasons",
+    "idea": "Hook on top. The bottom of the card holds why it could travel and its weakest point."
+   },
+   {
+    "n": 4,
+    "name": "Full Screen Poster",
+    "axis": "Whole screen",
+    "idea": "The page title comes off and the card takes the whole screen in Cardinal, with the hook as large as it will go."
+   },
+   {
+    "n": 5,
+    "name": "Hook Plus What You Would Film",
+    "axis": "Add the video",
+    "idea": "Hook on top. The bottom of the card holds one line on what the video would show."
+   }
+  ]
  }
 ]
