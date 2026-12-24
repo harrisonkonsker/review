@@ -997,5 +997,42 @@
     "idea": "Hook on top. The bottom of the card holds one line on what the video would show."
    }
   ]
+ },
+ {
+  "slug": "quiet",
+  "name": "Quieter Answer Buttons",
+  "what": "The four answer buttons under the swipe card are loud: a red Yes, a boxed button and underlined words on every card. Five quieter ways to answer. Swiping left and right works in all of them.",
+  "options": [
+   {
+    "n": 1,
+    "name": "Swipe Only (Recommended)",
+    "axis": "Nothing to look at",
+    "idea": "No buttons at all. Swipe left to pass, right for yes. The three dots in the card's corner open Not This Week and Yes, With Changes."
+   },
+   {
+    "n": 2,
+    "name": "Four Quiet Icons",
+    "axis": "Icons",
+    "idea": "Four thin grey icons with no words, boxes or color: pass, not this week, yes with changes, yes."
+   },
+   {
+    "n": 3,
+    "name": "Small Grey Words",
+    "axis": "Words",
+    "idea": "One line of small grey words. No boxes, no color."
+   },
+   {
+    "n": 4,
+    "name": "Inside the Card",
+    "axis": "Part of the card",
+    "idea": "Pass and yes sit as small grey icons at the bottom of the card. The dots between them open the other two."
+   },
+   {
+    "n": 5,
+    "name": "One Small Pill",
+    "axis": "Grouped",
+    "idea": "The four icons sit together in one small outlined pill under the card."
+   }
+  ]
  }
 ]
