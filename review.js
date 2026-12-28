@@ -184,7 +184,7 @@
     const context = (v.label || '').split(' · ').filter(part => part !== id).join(' · ');
     $('vidname').textContent = context ? ' · ' + context : '';
     if(vid.dataset.src !== v.file){ vid.dataset.src = v.file; vid.src = v.file; }
-    store.set('review.ver.' + VIDEO, id); render();
+    render();
   }
   $('ver').onchange = e => pick(e.target.value);
 
@@ -205,8 +205,7 @@
     const sel = $('ver');
     versions.forEach(v => { const o = document.createElement('option'); o.value = v.id; o.textContent = v.label || v.id; sel.appendChild(o); });
     if(!versions.length){ $('vidname').textContent = ' · No cut uploaded yet'; sel.disabled = true; return; }
-    const want = store.get('review.ver.' + VIDEO);
-    const id = versions.some(v => v.id===want) ? want : versions[0].id; sel.value = id; pick(id);
+    const id = versions[0].id; sel.value = id; pick(id);
     if(!SCRIPT) say('Notes aren\'t switched on yet.');
     load(); setInterval(() => { if(document.visibilityState==='visible' && $('composer').hidden) load(); }, 15000);
   })();
