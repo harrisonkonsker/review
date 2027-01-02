@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../review.css">
+<script>window.REVIEW = { video: 'idx30n', title: 'Mystery Patient: Why Do These Princes Keep Bleeding?' };</script>
+<script src="../config.js"></script>
+</head><body>
+<main class="wrap">
+  <header>
+    <div>
+      <h1 id="title">Mystery Patient: Why Do These Princes Keep Bleeding?</h1>
+      <p class="context">Review<span id="vidname"></span></p>
+    </div>
+    <label class="version">
+      <span id="versionLabel" aria-hidden="true">Version</span>
+      <select id="ver" aria-label="Choose Version" title="Choose Version"></select>
+    </label>
+  </header>
+  <div class="grid">
+    <section class="stage" aria-label="Cut Player">
+      <div class="player"><video id="vid" controls playsinline preload="metadata" aria-label="Cut Video"></video></div>
+      <div class="timeline" id="timeline">
+        <div id="bar" role="slider" aria-label="Video Timeline" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" tabindex="0">
+          <div id="fill"></div><div id="rng" hidden></div><div id="head"></div>
+        </div>
+        <div id="markers"></div>
+      </div>
+      <div class="tools">
+        <div class="time"><span id="time">0:00.00</span> <small id="duration">/ 0:00</small></div>
+        <div class="frames" role="group" aria-label="Playback Steps">
+          <button id="back2" aria-label="Back Two Seconds" title="Back Two Seconds">−2s</button>
+          <button id="prevf" aria-label="Previous Frame" title="Previous Frame (,)">−1f</button>
+          <button id="nextf" aria-label="Next Frame" title="Next Frame (.)">+1f</button>
+          <button id="fwd2" aria-label="Forward Two Seconds" title="Forward Two Seconds">+2s</button>
+        </div>
+      </div>
+      <button class="quiet" id="range" aria-pressed="false">Mark a Stretch</button>
+    </section>
+    <section class="notes" aria-labelledby="notesHeading">
+      <div class="section-head">
+        <h2 id="notesHeading">Notes</h2>
+        <button class="quiet" id="add" title="Add Note (N)">+ Add Note at 0:00</button>
+      </div>
+      <details id="filters">
+        <summary>Filters<span id="count"></span></summary>
+        <div class="tags" role="group" aria-label="Note Status">
+          <button class="chip on" data-f="open" aria-pressed="true">Open</button>
+          <button class="chip" data-f="all" aria-pressed="false">All</button>
+          <button class="chip" data-f="done" aria-pressed="false">Done</button>
+        </div>
+        <div class="tags" id="people" role="group" aria-label="Reviewer" hidden></div>
+      </details>
+      <div id="list"></div>
+      <button class="quiet" id="more" hidden aria-controls="list">See More</button>
+      <p class="status" id="status" role="status"></p>
+    </section>
+  </div>
+</main>
+<dialog id="sheet" aria-labelledby="at">
+  <form id="namebox" hidden>
+    <h2 id="nameTitle">Your Name</h2>
+    <label for="nm">Name</label>
+    <input type="text" id="nm" autocomplete="name" placeholder="First Name" required maxlength="60">
+    <button type="submit" class="primary">Continue</button>
+    <button type="button" class="quiet cancel" id="ncancel">Cancel</button>
+  </form>
+  <form id="composer" hidden>
+    <h2 id="at">Add Note</h2>
+    <p class="context" id="author"></p>
+    <label for="txt">Your Note</label>
+    <textarea id="txt" placeholder="What Should Change?" required></textarea>
+    <div class="tags" id="tags" role="group" aria-label="Note Type"></div>
+    <button type="submit" class="primary" id="save">Save Note</button>
+    <button type="button" class="quiet cancel" id="cancel">Cancel</button>
+    <div class="hint kbd">⌘/Ctrl + Enter saves.</div>
+    <p class="status" id="formStatus" role="status"></p>
+  </form>
+</dialog>
+<script src="../review.js"></script>
+</body></html>
